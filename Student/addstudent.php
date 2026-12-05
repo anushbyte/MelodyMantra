@@ -29,7 +29,6 @@ if(isset($_POST['stuemail']) && isset($_POST['checkemail'])){
     }
   }
 
-  //sdf
   // Student Login Verification
   if(!isset($_SESSION['is_login'])){
     if(isset($_POST['checkLogemail']) && isset($_POST['stuLogEmail']) && isset($_POST['stuLogPass'])){
